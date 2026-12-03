@@ -1,0 +1,15 @@
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\bin\Debug\net10.0\RPG_Console.exe
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\bin\Debug\net10.0\RPG_Console.deps.json
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\bin\Debug\net10.0\RPG_Console.runtimeconfig.json
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\bin\Debug\net10.0\RPG_Console.dll
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\bin\Debug\net10.0\RPG_Console.pdb
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.AssemblyInfoInputs.cache
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.AssemblyInfo.cs
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.csproj.CoreCompileInputs.cache
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.sourcelink.json
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.dll
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\refint\RPG_Console.dll
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.pdb
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\RPG_Console.genruntimeconfig.cache
+C:\Mboutrecht\Leerjaar 2\Framework\Periode_2\Odracht_2\RPG_Console\obj\Debug\net10.0\ref\RPG_Console.dll
