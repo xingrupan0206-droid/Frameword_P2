@@ -40,7 +40,7 @@ using var client = new HttpClient
     BaseAddress = new Uri("http://localhost:5000/")
 };
 
-var status = await client.GetFromJsonAsync<StatusDto>("api/game/status");
+var status = await client.GetFromJsonAsync<StatusDto>("api/game/infoj");
 Console.WriteLine(status?.Message);
 
 public record StatusDto(string Message);

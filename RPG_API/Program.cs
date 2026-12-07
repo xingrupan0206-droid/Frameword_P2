@@ -1,4 +1,4 @@
-// var builder = WebApplication.CreateBuilder(args);
+using Game.Api.Services;
 
 namespace Game.Features;
 
@@ -25,6 +25,7 @@ public static class Program
     private static void ConfigureServices(WebApplicationBuilder builder)
     {
         builder.Services.AddControllers();
+        builder.Services.AddScoped<GameService>();
     }
 }
 
